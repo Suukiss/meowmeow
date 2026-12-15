@@ -9,7 +9,7 @@
 ⠀⠀
 
 𓏺𓏺♡ ᭡  ՞  longan dragon⠀⠀༎⠀⠀crob ;
-selective sharing꒱  ۫⑅ romantic  ◟ 𓈒
+selective sharing ꒱  ۫⑅ romantic  ◟ 𓈒
 
 ⠀
 
