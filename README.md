@@ -1,5 +1,5 @@
 # ִ۫ 𓏼ᕱॱֺ my yumelist  ̫̫ ׅ⑅𓈒
- ✿ ᩧ reminder, i'm extremely aroace!! these are some of the few that I can still love. 𓈒݂ ࣪ ᧆ
+ ✿ ᩧ you are super super cute!!! 𓈒݂ ࣪ ᧆ
 
 ⠀
 
