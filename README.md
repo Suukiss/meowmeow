@@ -21,4 +21,4 @@ kitty sharing ꒱ ۫⑅ platonic  ◟ 𓈒
 ◌ 𓏼੭՞𓈒  croissant⠀⠀༎⠀⠀crob ;
 kitty sharing ꒱ ۫⑅ platonic  ◟ 𓈒
 
-<img width="706" height="885" alt="89f0da8c158aa047cf7ecfc3354a7a87" src="https://github.com/user-attachments/assets/8f43d48c-c296-4d60-94fd-6a0cd81eab19" />
+<img width="1000" height="578" alt="Cutscene9066_01_01" src="https://github.com/user-attachments/assets/1b9f6b24-af49-4903-b966-becf78544369" />
